@@ -15,6 +15,18 @@ Sistema web PHP para aceitar pagamentos com cartão de crédito/débito e PIX vi
 - Webhook para confirmação de pagamento
 - API REST para integração com outros sistemas
 
+### MoreFun MF360 (módulo Android separado)
+
+A pasta **android-mf360/** contém um aplicativo complementar Android 10+.
+Ele pode emitir Pix em BRL usando **as APIs PHP já existentes** (HTTPS), mostrar
+QR e consultar o pagamento. Nunca coloca o Access Token Mercado Pago no terminal.
+
+Para cartões por aproximação, chip ou tarja, o aplicativo identifica o modo
+solicitado mas **não cobra** até obtermos SDK autorizado de adquirente
+homologada para a MF360. O formulário de cartão digitado deste site continua
+funcionando de forma independente. Veja **android-mf360/README.md**.
+
+
 ## ⚙️ Instalação
 
 ### 1. Banco de dados
